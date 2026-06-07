@@ -1,0 +1,13 @@
+[project]
+name = "procare-photos"
+version = "0.1.0"
+description = "Download full-resolution photos from Procare gallery by month range"
+requires-python = ">=3.9"
+dependencies = [
+    "playwright>=1.60.0",
+]
+
+[tool.uv]
+# After installing, run: uv run playwright install chrome
+# Then: uv run python download_procare_gallery.py
+
